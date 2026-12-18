@@ -2,35 +2,35 @@
 
 <p align="center">
   <a href="https://basecoatui.com" title="Basecoat UI">
-    <img src="https://basecoatui.com/assets/favicon.svg" alt="Basecoat UI" height="48">
+    <img src="https://basecoatui.com/assets/favicon.svg" alt="Basecoat UI" height="32">
   </a>
   &nbsp;&nbsp;&nbsp;
   <a href="https://laravel.com/docs" title="Laravel">
-    <img src="https://cdn.simpleicons.org/laravel" alt="Laravel" height="48">
+    <img src="https://cdn.simpleicons.org/laravel" alt="Laravel" height="32">
   </a>
   &nbsp;&nbsp;&nbsp;
   <a href="https://livewire.laravel.com/docs" title="Livewire">
-    <img src="https://cdn.simpleicons.org/livewire" alt="Livewire" height="48">
+    <img src="https://cdn.simpleicons.org/livewire" alt="Livewire" height="32">
   </a>
   &nbsp;&nbsp;&nbsp;
   <a href="https://inertiajs.com" title="Inertia.js">
-    <img src="https://cdn.simpleicons.org/inertia" alt="Inertia.js" height="48">
+    <img src="https://cdn.simpleicons.org/inertia" alt="Inertia.js" height="32">
   </a>
   &nbsp;&nbsp;&nbsp;
   <a href="https://vuejs.org" title="Vue.js">
-    <img src="https://cdn.simpleicons.org/vuedotjs" alt="Vue.js" height="48">
+    <img src="https://cdn.simpleicons.org/vuedotjs" alt="Vue.js" height="32">
   </a>
   &nbsp;&nbsp;&nbsp;
   <a href="https://react.dev" title="React">
-    <img src="https://cdn.simpleicons.org/react" alt="React" height="48">
+    <img src="https://cdn.simpleicons.org/react" alt="React" height="32">
   </a>
   &nbsp;&nbsp;&nbsp;
   <a href="https://tailwindcss.com/docs" title="Tailwind CSS">
-    <img src="https://cdn.simpleicons.org/tailwindcss" alt="Tailwind CSS" height="48">
+    <img src="https://cdn.simpleicons.org/tailwindcss" alt="Tailwind CSS" height="32">
   </a>
   &nbsp;&nbsp;&nbsp;
   <a href="https://vite.dev" title="Vite">
-    <img src="https://cdn.simpleicons.org/vite" alt="Vite" height="48">
+    <img src="https://cdn.simpleicons.org/vite" alt="Vite" height="32">
   </a>
 </p>
 
