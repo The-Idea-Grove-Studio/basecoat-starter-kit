@@ -1,4 +1,4 @@
-# Basecoat Starter Kit
+<h1 align="center">Basecoat Starter Kit</h1>
 
 <p align="center">
   <a href="https://basecoatui.com" title="Basecoat UI">
