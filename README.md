@@ -16,7 +16,7 @@
   <a href="https://inertiajs.com" title="Inertia.js">
     <img src="https://cdn.simpleicons.org/inertia" alt="Inertia.js" height="48">
   </a>
-  <br><br>
+  &nbsp;&nbsp;&nbsp;
   <a href="https://vuejs.org" title="Vue.js">
     <img src="https://cdn.simpleicons.org/vuedotjs" alt="Vue.js" height="48">
   </a>
