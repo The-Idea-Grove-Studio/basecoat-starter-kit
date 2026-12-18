@@ -1,0 +1,9 @@
+Route::middleware(['auth', 'verified'])->group(function () {
+    Route::view('/dashboard', 'dashboard')->name('dashboard');
+    Route::view('/components', 'showcase')->name('showcase');
+});
+
+Route::middleware('auth')->group(function () {
+    Route::livewire('/settings/profile', \App\Livewire\Settings\Profile::class)->name('settings.profile');
+    Route::livewire('/settings/password', \App\Livewire\Settings\Password::class)->name('settings.password');
+});
