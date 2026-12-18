@@ -13,6 +13,7 @@ use Illuminate\Support\Facades\File;
 use Illuminate\Support\Facades\Process;
 use Illuminate\Support\Facades\Schema;
 use InvalidArgumentException;
+
 use function Laravel\Prompts\confirm;
 use function Laravel\Prompts\select;
 

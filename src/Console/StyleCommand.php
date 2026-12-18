@@ -5,6 +5,7 @@ namespace Ideagrovestudio\BasecoatStarter\Console;
 use Ideagrovestudio\BasecoatStarter\BasecoatStyle;
 use Illuminate\Console\Command;
 use InvalidArgumentException;
+
 use function Laravel\Prompts\select;
 
 class StyleCommand extends Command
